@@ -70,7 +70,8 @@
     <main>
       <header>
         <h1>Datenschutzerklärung – Tracklio – Time Tracker</h1>
-        <p>Stand: 21. September 2026</p>
+        <a href="#en" lang="en">English</a>
+        <p>Stand: 14. Dezember 2026</p>
         <p>
           Der Schutz Ihrer persönlichen Daten ist uns sehr wichtig. In dieser Datenschutzerklärung
           informieren wir Sie darüber, welche Daten bei der Nutzung der App „Tracklio – Time Tracker“
@@ -98,14 +99,9 @@
       <section>
         <h2>2. Allgemeine Hinweise zur Datenverarbeitung</h2>
         <p>
-          Die Nutzung der App Tracklio – Time Tracker ist grundsätzlich möglich, ohne personenbezogene Daten
-          anzugeben.
-        </p>
-        <p>
-          Arbeitszeiten, Abwesenheitszeiträume, Notizen und Exportdateien werden lokal auf dem
-          Gerät gespeichert und nicht an Firebase übertragen. Nur wenn die Nutzerin oder der Nutzer
-          ausdrücklich einwilligt, verarbeitet die App die nachfolgend beschriebenen Analyse- oder
-          Diagnosedaten über Firebase.
+          Sie können Tracklio ohne Konto nutzen. Die App speichert Ihre Einträge lokal.
+          Sie entscheiden getrennt, ob Sie Nutzungsdaten oder Fehlerberichte mit Google Firebase
+          teilen möchten. Beide Optionen sind freiwillig. Abschnitt 4 beschreibt die Daten im Einzelnen.
         </p>
         <p>
           Beim Besuch der Websites verarbeitet der Hosting-Anbieter GitHub Pages technisch
@@ -128,31 +124,28 @@
         <p>
           Die optionale Verarbeitung von Analyse- und Diagnosedaten erfolgt auf Grundlage Ihrer
           Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Sie können Ihre Einwilligung jederzeit mit
-          Wirkung für die Zukunft in der App unter „Einstellungen“ → „Diagnose &amp; Verbesserung“
+          Wirkung für die Zukunft in der App unter „Einstellungen“ → „Analyse &amp; Diagnose“
           widerrufen.
         </p>
       </section>
 
       <section>
         <h2>4. Welche Daten werden verarbeitet?</h2>
-        <h3>a) Datenverarbeitung in der App</h3>
-        <p>Die App:</p>
-        <ul>
-          <li>erstellt keine Nutzerkonten</li>
-          <li>verlangt keine Registrierung</li>
-          <li>erhebt keine Namen oder E-Mail-Adressen</li>
-          <li>speichert Arbeitszeiten, Abwesenheitszeiträume und Notizen nicht in einer Cloud</li>
-          <li>nutzt optionale Analyse- und Diagnosedienste nur nach Einwilligung</li>
-        </ul>
+        <h3>a) Nutzung ohne Konto</h3>
+        <p>Tracklio verlangt weder eine Registrierung noch Ihren Namen oder Ihre E-Mail-Adresse.
+          Sie können Ihre Zeiten auch ohne Analyse und Diagnose erfassen.</p>
 
-        <h3>b) Lokale App-Daten</h3>
-        <p>Die App ermöglicht die manuelle Erfassung von Arbeitszeiten und Abwesenheiten.</p>
-        <p>Diese Daten:</p>
-        <ul>
-          <li>bleiben ausschließlich auf dem Endgerät</li>
-          <li>können jederzeit von der Nutzerin / dem Nutzer gelöscht werden</li>
-          <li>werden nicht ausgewertet oder weitergegeben</li>
-        </ul>
+        <h3>b) Lokale Daten, Sicherungen und Exporte</h3>
+        <p>Tracklio speichert Beginn und Ende Ihrer Arbeit, Notizen, Abwesenheiten mit Zeitraum
+          und Art (z. B. Urlaub oder Krankheit), Arbeitspläne und Einstellungen auf Ihrem Gerät.
+          Ab Version 1.5 gehören dazu auch manuelle Pausen, Pausenregeln, der Anfangssaldo und
+          Korrekturen samt Notizen. Die App berechnet daraus lokal Arbeitszeiten, Sollzeiten
+          und Salden. App und Widget teilen für den Timer lokal eine Kennung und Zeitstempel.</p>
+        <p>Tracklio bietet keine eigene Cloud-Synchronisierung. Je nach Geräteeinstellungen
+          können App-Daten in einem <a href="https://support.apple.com/de-de/108770">iCloud-Backup</a>
+          enthalten sein. CSV- und PDF-Dateien entstehen auf dem Gerät. Sie wählen beim Teilen
+          den Empfänger oder Speicherort. Das Löschen der Einträge in Tracklio entfernt keine
+          bereits gespeicherten oder versendeten Kopien.</p>
 
         <h3>c) Optionale Analyse- und Diagnosedaten</h3>
         <p>
@@ -160,13 +153,19 @@
           sind standardmäßig deaktiviert und können im Onboarding oder später getrennt voneinander
           aktiviert und deaktiviert werden.
         </p>
-        <p><strong>Firebase Analytics</strong> verarbeitet bei Einwilligung insbesondere:</p>
-        <ul>
-          <li>eine Firebase-Installationskennung sowie technische App- und Geräteinformationen</li>
-          <li>Ereignisse zur Nutzung von Onboarding, Zeiterfassung, manuellen Einträgen und Exporten</li>
-          <li>das Ereignis, dass eine Abwesenheit erstellt wurde, ohne deren Kategorie</li>
-          <li>keine konkreten Arbeitszeiten, Abwesenheitszeiträume, Abwesenheitsarten, Notizen oder Exportinhalte</li>
-        </ul>
+        <p>Wenn Sie <strong>Firebase Analytics</strong> aktivieren, erfasst Google unter anderem
+          eine Kennung der App-Instanz, App- und Geräteinformationen und automatisch erfasste
+          Nutzungsereignisse. Google kann aus der IP-Adresse die ungefähre Region ableiten.
+          Weitere Einzelheiten finden Sie bei <a href="https://support.google.com/analytics/answer/11593727?hl=de">Google Analytics</a>.</p>
+        <p>Tracklio meldet den Abschluss der Einführung, Timer-Start und -Stopp mit Auslöser,
+          das Anlegen manueller Einträge oder Abwesenheiten sowie Exportstart, Format und Ergebnis.
+          Die Zeitstempel der Timer-Ereignisse können Rückschlüsse auf Ihre Arbeitszeiten erlauben.
+          Tracklio fügt diesen Ereignissen keine gespeicherten Arbeitszeiten, Abwesenheitszeiträume
+          oder -arten, Notizen, Pausenwerte, Arbeitspläne, Salden oder Exportinhalte bei.</p>
+        <p>Crashlytics kann Abstürze auch bei ausgeschaltetem Versand lokal zwischenspeichern.
+          Beim App-Start veranlasst Tracklio je nach Ihrer Auswahl den Versand oder die Löschung
+          ausstehender Berichte. Beim Aktivieren oder Widerrufen veranlasst die App die Löschung
+          noch nicht gesendeter Berichte.</p>
         <p><strong>Firebase Crashlytics</strong> verarbeitet bei Einwilligung insbesondere:</p>
         <ul>
           <li>Absturzberichte, Stack Traces und von der App erfasste nicht schwerwiegende Fehler</li>
@@ -187,6 +186,17 @@
           Websites benötigt. Die Tracklio-Websites setzen selbst keine Analyse-, Werbe- oder
           Marketing-Cookies ein.
         </p>
+
+        <h3>e) Support per E-Mail</h3>
+        <p>Wenn Sie uns schreiben, verarbeiten wir Ihre E-Mail-Adresse, gegebenenfalls Ihren Namen,
+          Ihre Nachricht und freiwillige Anhänge wie Screenshots über Gmail (Google), um
+          Ihre Anfrage zu bearbeiten. Grundlage ist unser berechtigtes Interesse an der
+          Beantwortung von Supportanfragen (Art. 6 Abs. 1 lit. f DSGVO). Soweit die
+          Anfrage zur Erfüllung eines Vertrags erforderlich ist, gilt Art. 6 Abs. 1 lit. b
+          DSGVO. Bitte schwärzen Sie persönliche Angaben und senden Sie keine
+          Gesundheitsdaten. Wir bewahren den Schriftwechsel nur so lange auf, wie es für
+          die Bearbeitung und etwaige Rückfragen erforderlich ist oder gesetzliche
+          Aufbewahrungspflichten bestehen.</p>
       </section>
 
       <section>
@@ -203,10 +213,11 @@
       <section>
         <h2>6. Weitergabe von Daten an Dritte</h2>
         <p>
-          Lokal gespeicherte Arbeitszeiten, Abwesenheitszeiträume, Notizen und Exportinhalte werden
-          nicht an den Betreiber oder an Dritte übertragen. Bei erteilter Einwilligung werden die in
-          Abschnitt 4 c beschriebenen Analyse- oder Diagnosedaten an Google Firebase übermittelt.
-          Diensteanbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.
+          Tracklio lädt Ihre Zeiteinträge nicht automatisch auf einen Server hoch. Wenn Sie
+          Dateien teilen oder uns eine E-Mail senden, erhalten die gewählten Empfänger die
+          mitgeteilten Inhalte. Mit Ihrer Einwilligung übermittelt die App die in Abschnitt 4 c
+          beschriebenen Analyse- oder Diagnosedaten an Google Firebase.
+        Diensteanbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.
           Eine Verarbeitung durch Google LLC und weitere Unterauftragnehmer in den USA oder anderen
           Drittländern ist möglich. Google stützt solche Übermittlungen unter anderem auf
           Angemessenheitsbeschlüsse und Standardvertragsklauseln. Weitere Informationen finden Sie in
@@ -308,9 +319,10 @@
 
       <hr />
 
+      <article id="en" lang="en">
       <header>
         <h1>Privacy Policy – Tracklio – Time Tracker</h1>
-        <p>Last updated: September 21, 2026</p>
+        <p>Last updated: December 14, 2026</p>
         <p>
           Protecting your personal data is very important to us. This privacy policy explains
           which data is processed when using the “Tracklio – Time Tracker” app and when visiting
@@ -333,12 +345,9 @@
 
       <section>
         <h2>2. General information on data processing</h2>
-        <p>Tracklio – Time Tracker can generally be used without providing personal data.</p>
-        <p>
-          Working hours, absence periods, notes, and export files are stored locally on the device
-          and are not sent to Firebase. Only after the user explicitly consents does the app process
-          the analytics or diagnostic data described below through Firebase.
-        </p>
+        <p>You can use Tracklio without an account. The app stores your entries locally.
+          You choose separately whether to share usage data or error reports with Google Firebase.
+          Both options are voluntary. Section 4 describes the data involved.</p>
         <p>
           When the websites are visited, the GitHub Pages hosting provider processes technically
           necessary access data. App data and website access data are separate from each other.
@@ -359,43 +368,45 @@
         <p>
           Optional analytics and diagnostics processing is based on consent under Art. 6(1)(a)
           GDPR. Consent can be withdrawn at any time with future effect under “Settings” →
-          “Diagnostics &amp; Improvement” in the app.
+          “Analytics &amp; Diagnostics” in the app.
         </p>
       </section>
 
       <section>
         <h2>4. What data is processed?</h2>
-        <h3>a) Data processing in the app</h3>
-        <p>The app:</p>
-        <ul>
-          <li>does not create user accounts</li>
-          <li>does not require registration</li>
-          <li>does not collect names or email addresses</li>
-          <li>does not store working hours, absence periods, or notes in the cloud</li>
-          <li>uses optional analytics and diagnostics services only after consent</li>
-        </ul>
+        <h3>a) Using Tracklio without an account</h3>
+        <p>Tracklio does not require registration, your name or your email address.
+          You can track time with both analytics and diagnostics turned off.</p>
 
-        <h3>b) Local app data</h3>
-        <p>The app allows manual entry of working hours and absences.</p>
-        <p>This data:</p>
-        <ul>
-          <li>remains only on the device</li>
-          <li>can be deleted at any time by the user</li>
-          <li>is not analyzed or shared</li>
-        </ul>
+        <h3>b) Local data, backups and exports</h3>
+        <p>Tracklio stores work start and end times, notes, absence dates and types
+          (such as vacation or sick leave), work schedules and preferences on your device.
+          From version 1.5, this also includes manual breaks, break rules, opening balances
+          and adjustments with notes. The app calculates work time, targets and balances locally.
+          The app and widget share an identifier and timestamps locally to display the timer.</p>
+        <p>Tracklio has no cloud sync service of its own. Depending on your device settings,
+          <a href="https://support.apple.com/en-us/108770">iCloud Backup</a> may include app data.
+          CSV and PDF files are created on your device. You choose where to save or send them.
+          Deleting entries in Tracklio does not remove copies you have saved or shared.</p>
 
         <h3>c) Optional analytics and diagnostic data</h3>
         <p>
           Tracklio uses Google Firebase Analytics and Firebase Crashlytics. Both functions are
           disabled by default and can be enabled or disabled separately during onboarding or later.
         </p>
-        <p><strong>Firebase Analytics</strong> processes, after consent:</p>
-        <ul>
-          <li>a Firebase installation identifier and technical app and device information</li>
-          <li>events about onboarding, time tracking, manual entries, and exports</li>
-          <li>the event that an absence was created, without its category</li>
-          <li>no actual working times, absence periods, absence types, notes, or export contents</li>
-        </ul>
+        <p>If you enable <strong>Firebase Analytics</strong>, Google collects an app instance
+          identifier, app and device information and automatic usage events, among other data.
+          Google may infer your approximate region from your IP address.
+          See <a href="https://support.google.com/analytics/answer/11593727?hl=en">Google Analytics</a> for details.</p>
+        <p>Tracklio reports onboarding completion, timer starts and stops and their source,
+          creation of manual entries or absences, and export starts, formats and outcomes.
+          Timer event timestamps may reveal when you work. Tracklio does not attach saved work
+          times, absence dates or types, notes, break values, schedules, balances or exported
+          content to these events.</p>
+        <p>Crashlytics may temporarily store crash information locally even when reporting is off.
+          At launch, Tracklio requests that pending reports be sent or deleted according to your
+          choice. When you enable reporting or withdraw consent, the app requests deletion of
+          any unsent reports.</p>
         <p><strong>Firebase Crashlytics</strong> processes, after consent:</p>
         <ul>
           <li>crash reports, stack traces, and non-fatal errors recorded by the app</li>
@@ -414,6 +425,15 @@
           required to deliver, stabilize, and secure the websites. The Tracklio websites themselves
           do not use analytics, advertising, or marketing cookies.
         </p>
+
+        <h3>e) Email support</h3>
+        <p>If you contact us, we process your email address, your name if provided, your message and
+          any attachments such as screenshots through Gmail (Google) to respond to you. We
+          rely on our legitimate interest in answering support requests (Art. 6(1)(f)
+          GDPR). Where handling your request is necessary to perform a contract, Art.
+          6(1)(b) GDPR applies. Please redact personal information and do not send health
+          data. We keep correspondence only as long as needed to handle your request and
+          follow-up questions or as required by law.</p>
       </section>
 
       <section>
@@ -430,10 +450,11 @@
       <section>
         <h2>6. Data sharing with third parties</h2>
         <p>
-          Locally stored working hours, absence periods, notes, and export contents are not sent to
-          the operator or third parties. If consent is granted, the analytics or diagnostic data
-          described in section 4(c) is sent to Google Firebase. The service provider is Google
-          Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Processing by Google LLC
+          Tracklio does not automatically upload time entries to a server. If you share files or
+          email us, the recipients you select receive the contents you send. With your consent,
+          the app sends the analytics or diagnostic data described in section 4(c) to Google
+          Firebase. The service provider is Google
+        Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Processing by Google LLC
           and other subprocessors in the United States or other third countries may occur. Google
           relies on safeguards including adequacy decisions and standard contractual clauses for
           such transfers. For details, see Firebase’s
@@ -528,6 +549,7 @@
         </p>
       </section>
 
+      </article>
       <footer>
         <p><a href="index.html">Zur Startseite</a></p>
         <p><a href="support.html">Zur Support-Seite</a></p>
